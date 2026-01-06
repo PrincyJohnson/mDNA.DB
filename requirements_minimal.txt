@@ -1,0 +1,12 @@
+# Minimal requirements for test_cpg_snp_finder.py
+# These are the only packages needed for the CpG-SNP finder test script
+
+pandas>=2.0.0
+numpy>=1.24.0
+pysam>=0.21.0
+
+# Note: pybedtools and pyBigWig are optional and not needed for the test script
+# They require C++ compilation tools (g++) which may not be available
+
+
+
